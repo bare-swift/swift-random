@@ -1,0 +1,17 @@
+swift-random
+Copyright (c) 2026 The bare-swift Project Authors.
+
+This product is licensed under the Apache License, Version 2.0, with LLVM
+exceptions. See LICENSE for details.
+
+This product includes software derived from the following Rust crates:
+
+  rand_xoshiro  — https://crates.io/crates/rand_xoshiro  (MIT OR Apache-2.0)
+  rand_core     — https://crates.io/crates/rand_core     (MIT OR Apache-2.0)
+
+which in turn translate the public-domain C reference implementations by
+David Blackman and Sebastiano Vigna (https://prng.di.unimi.it/).
+
+See those crates for the original source and license. The Swift translation
+is independent; no Rust source is included. The test suite ports the
+crate's reference-vector tests.
